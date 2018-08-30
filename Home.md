@@ -26,9 +26,12 @@ linux/samples/bpf/에서 sudo make
 ```
 ```
 vm에서
-vertualBox settings->Network->advanced->port porwarding->host port 2222, guest port 22 설정 시 루프백으로 ssh 가능
+
 sudo dpkg -i ./*.deb
 reboot
+
+virtualBox Global Tools -> create
+vm settings -> network -> attached to를 Host-only Adapter로 변경.
 
 sudo apt-get install llvm clang
 
@@ -38,6 +41,6 @@ bpf/에서 sudo ./xdp_rxq_info --dev enp0s3
 host 에서
 sudo apt-get install hping3
 
-sudo hping3 -2 127.0.0.1 -s 2222 -p 22 -k --flood
+sudo hping3 -2 127.0.0.1 -k --flood
 로 ping 전송 후 vm에서 결과 확인.
 ```
