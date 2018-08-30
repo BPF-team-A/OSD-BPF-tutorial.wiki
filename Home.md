@@ -13,7 +13,7 @@ xdp_rxq_info_user에서 xdp_rxq_info_kernel커널을 부름, 소스코드 분석
 
 
 ```
-host에서 git/linux bpd꺼 클론받아 오기.
+host에서 git/linux bpf꺼 클론받아 오기.
 sudo make-kpkg -j8 --initrd --append-to-vertion=<버전이름> kernel-image kernel-headers modules
 -> .deb 파일 생성
 
