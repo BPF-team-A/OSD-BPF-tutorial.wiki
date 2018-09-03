@@ -1,1 +1,1 @@
-test
+Pull Request시 Conflict상황에서 Rebase하며 실습하는 과정을 설명합니다.
