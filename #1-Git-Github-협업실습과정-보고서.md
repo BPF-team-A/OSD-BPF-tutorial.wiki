@@ -3,7 +3,7 @@ Pull Request시 Conflict상황에서 Rebase하며 실습하는 과정을 설명�
 git사용
 
 1. repository를 생성한다.
-2. git clone으로 복사한다 예시)git clone ???https://github.com/BPF-team-A/test-repo-TeamA.git
+2. git clone으로 복사한다 예시)git clone https://github.com/BPF-team-A/test-repo-TeamA.git
 3. cd를 이용하여 디렉토리변경 예시)cd test-repo-TeamA
 4. vi Read.md를 클릭하여 안에 파일생성 wq를 마지막에 누르면 저장 후 나온다
 5. git add Read.md 또는 git add . 이용
