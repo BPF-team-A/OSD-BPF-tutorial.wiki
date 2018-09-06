@@ -1,4 +1,17 @@
 ## samples/bpf/xdp_rx_info 실행하는 방법
+```
+vm에서
+
+sudo dpkg -i ./*.deb
+reboot
+
+virtualBox Global Tools -> create
+vm settings -> network -> attached to를 Host-only Adapter로 변경.
+
+sudo apt-get install llvm clang
+
+bpf/에서 sudo ./xdp_rxq_info --dev enp0s3
+```
 ## `hping --flood` 보내는 방법
 ```
 host 에서
