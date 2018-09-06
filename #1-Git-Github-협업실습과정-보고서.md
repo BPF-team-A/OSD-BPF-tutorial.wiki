@@ -1,5 +1,5 @@
 Pull Request시 Conflict상황에서 Rebase하며 실습하는 과정을 설명합니다.
-```
+
 git사용
 
 1. repository를 생성한다.
@@ -21,8 +21,14 @@ fork 떠서 쓰는법(바탕화면에 디렉토리하나 만들기:mkdir testfor
 7. git-hub에서 pull-request를 한다.
 8. 이미 원래파일이 수정되었으면 충돌이 발생하여 오류가 날 것이다.
 
-충돌시 해결법
+Pull request 충돌 시 해결 시나리오.
+* First Commit 제출 및 push.
+![](https://user-images.githubusercontent.com/42794371/44985900-f7bef700-afbc-11e8-8672-5261bddec31e.PNG)
+* 다른 사람이 PR 한 뒤 Pull Request하여, conflict 발생.
+![](https://user-images.githubusercontent.com/42794371/44985969-3c4a9280-afbd-11e8-8952-3eb3cd2a94cd.PNG)
 
+
+해결 과정.
 1. git add remote upstream https://github.com/BPF-team-A/test-repo-TeamA.git
 2. git fetch upstream master
 3. git rebase upstream/master
@@ -30,4 +36,5 @@ fork 떠서 쓰는법(바탕화면에 디렉토리하나 만들기:mkdir testfor
 5. git add .
 6. git rebase --continue
 7. git push origin master -f
-```
+![](https://user-images.githubusercontent.com/42794371/44986003-4d939f00-afbd-11e8-8e07-d3c71f50aa13.PNG)
+
