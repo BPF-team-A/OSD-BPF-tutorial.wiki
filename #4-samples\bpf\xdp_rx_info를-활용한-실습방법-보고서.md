@@ -1,3 +1,10 @@
-1. samples/bpf/xdp_rx_info 실행하는 방법
-1. `hping --flood` 보내는 방법
-1. rx_queue 로그 확인
+## samples/bpf/xdp_rx_info 실행하는 방법
+## `hping --flood` 보내는 방법
+```
+host 에서
+sudo apt-get install hping3
+
+sudo hping3 -2 127.0.0.1 -k --flood
+로 ping 전송 후 vm에서 결과 확인.
+```
+## rx_queue 로그 확인
